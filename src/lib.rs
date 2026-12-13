@@ -53,6 +53,8 @@ use laravel::routing::{Route, Router};
 use livewire::{Component, Definition, Invocation, Render, State};
 
 pub mod commands;
+#[cfg(feature = "testing")]
+pub mod testing;
 
 pub use volt_macros::component;
 

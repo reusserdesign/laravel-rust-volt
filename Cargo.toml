@@ -1,6 +1,6 @@
 [package]
 name = "laravel-rust-volt"
-version = "0.0.0"
+version = "0.3.0"
 edition = "2024"
 rust-version = "1.99"
 description = "Single-definition Livewire components for Laravel for Rust, after Livewire Volt: state, actions, computed values, hooks, rules, and template together in one place."
@@ -27,7 +27,7 @@ laravel-rust = { version = "0.3", default-features = false }
 # Livewire 0.3 is tagged on GitHub before it is on crates.io: Cargo builds the tag until then,
 # and `cargo publish` uses the crates.io version.
 laravel-rust-livewire = { version = "0.3.0", git = "https://github.com/reusserdesign/laravel-rust-livewire", tag = "v0.3.0" }
-volt-macros = { package = "laravel-rust-volt-macros", version = "=0.0.0", path = "macros" }
+volt-macros = { package = "laravel-rust-volt-macros", version = "=0.3.0", path = "macros" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 

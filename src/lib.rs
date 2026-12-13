@@ -35,7 +35,7 @@
 //! ```
 //!
 //! Volt components are Livewire components, so register their definitions with Livewire, and
-//! install Volt beside it:
+//! install Volt beside it for `make:volt`:
 //!
 //! ```ignore
 //! providers
@@ -51,6 +51,8 @@ use laravel::container::Registrar;
 use laravel::foundation::ServiceProvider;
 use laravel::routing::{Route, Router};
 use livewire::{Component, Definition, Invocation, Render, State};
+
+pub mod commands;
 
 pub use volt_macros::component;
 
@@ -84,7 +86,7 @@ impl VoltConfig {
     }
 }
 
-/// The Volt service provider, which reads Volt's settings. Install it beside Livewire's.
+/// The Volt service provider, which adds the `make:volt` command. Install it beside Livewire's.
 #[derive(Debug, Clone, Default)]
 pub struct Volt;
 
@@ -101,7 +103,9 @@ impl ServiceProvider for Volt {
         config.set(VoltConfig::from_env(env));
     }
 
-    fn register(&self, _app: &mut Registrar) {}
+    fn register(&self, app: &mut Registrar) {
+        app.commands().add::<commands::MakeVolt>();
+    }
 }
 
 /// Registers a full-page Volt component at `uri`, as `Volt::route()` does.

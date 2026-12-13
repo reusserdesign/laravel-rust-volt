@@ -1,0 +1,20 @@
+[package]
+name = "laravel-rust-volt-macros"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.99"
+description = "The procedural macro of laravel-rust-volt: volt::component!."
+license = "MIT"
+readme = "../README.md"
+keywords = ["laravel", "livewire", "volt", "macros"]
+categories = ["web-programming"]
+repository = "https://github.com/reusserdesign/laravel-rust-volt"
+
+[lib]
+name = "volt_macros"
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full", "extra-traits"] }

@@ -6,14 +6,14 @@ Single-definition Livewire components for [Laravel for Rust](https://github.com/
 
 ```toml
 [dependencies]
-laravel-rust-livewire = "0.3"
+laravel-rust-livewire = "0.4"
 laravel-rust-volt = "0.3"
 
 [dev-dependencies]
 laravel-rust-volt = { version = "0.3", features = ["testing"] }
 ```
 
-The crates import as `livewire` and `volt`. They need `laravel-rust` 0.3 and Rust 1.99.
+The crates import as `livewire` and `volt`. They need `laravel-rust` 0.4 and Rust 1.99.
 
 Define a component with `volt::component!`. Its `state` block is the initial state, as `state([...])`; each field is a property, with its first value after `=`:
 

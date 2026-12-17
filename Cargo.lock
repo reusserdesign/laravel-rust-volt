@@ -1949,7 +1949,7 @@ dependencies = [
 
 [[package]]
 name = "laravel-rust-volt"
-version = "0.3.0"
+version = "0.4.0"
 dependencies = [
  "laravel-rust",
  "laravel-rust-livewire",
@@ -1962,7 +1962,7 @@ dependencies = [
 
 [[package]]
 name = "laravel-rust-volt-macros"
-version = "0.3.0"
+version = "0.4.0"
 dependencies = [
  "proc-macro2",
  "quote",

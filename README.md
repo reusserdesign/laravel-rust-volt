@@ -7,10 +7,10 @@ Single-definition Livewire components for [Laravel for Rust](https://github.com/
 ```toml
 [dependencies]
 laravel-rust-livewire = "0.4"
-laravel-rust-volt = "0.3"
+laravel-rust-volt = "0.4"
 
 [dev-dependencies]
-laravel-rust-volt = { version = "0.3", features = ["testing"] }
+laravel-rust-volt = { version = "0.4", features = ["testing"] }
 ```
 
 The crates import as `livewire` and `volt`. They need `laravel-rust` 0.4 and Rust 1.99.
